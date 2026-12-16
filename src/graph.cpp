@@ -3,6 +3,7 @@
 struct Node {
     int v;
     Node* next;
+    Node* left
 };
 
 int main() {
